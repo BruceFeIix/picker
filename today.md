@@ -1,220 +1,376 @@
-# 每日安全资讯（2026-12-02）
+# 每日安全资讯（2026-12-05）
 
-- Tenable Blog
-  - [ ] [Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security](https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security)
-  - [ ] [How to turn legacy remediation playbooks into AI agents and share them with everyone](https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange)
-- Recent Commits to cve:main
-  - [ ] [Update Tue Dec  1 15:39:37 UTC 2026](https://github.com/trickest/cve/commit/1ebb82ad7c9b626c45b9fe75569566e466432392)
-- 安全客-有思想的安全新媒体
-  - [ ] [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
-  - [ ] [科技云报到：AI竞争的最大误区：高估了模型，低估了数据](https://www.anquanke.com/post/id/316563)
-  - [ ] [号称100防渗透的美军云平台破了](https://www.anquanke.com/post/id/316597)
-- 博客
-  - [ ] [清末在边疆推行“新政”与郡县制改革](https://dyrnq.com/%e6%b8%85%e6%9c%ab%e5%9c%a8%e8%be%b9%e7%96%86%e6%8e%a8%e8%a1%8c%e6%96%b0%e6%94%bf%e4%b8%8e%e9%83%a1%e5%8e%bf%e5%88%b6%e6%94%b9%e9%9d%a9/)
-  - [ ] [Kubernetes Ingress  Prefix and ImplementationSpecific](https://dyrnq.com/kubernetes-ingress-prefix-and-implementationspecific/)
 - 先知安全技术社区
-  - [ ] [PCTF2026密码部分题解（3、4周）](https://xz.aliyun.com/news/93551)
-  - [ ] [PCTF2026密码部分题解（1、2周）](https://xz.aliyun.com/news/93550)
-- obaby 𝐢‍𝐧⃝ void
-  - [ ] [PicPress 轻压 本地图片压缩工具 — 造轮子系列](https://zhongxiaojie.cn/post/2557/)
+  - [ ] [Claude Code Auto Mode 远程代码执行攻击链复现与分析](https://xz.aliyun.com/news/93568)
 - Paper - 知道创宇404实验室
-  - [ ] [通过沉浸式训练构建不成熟组织抵御网络危机的韧性](https://paper.seebug.org/3539)
-- Microsoft Security Blog
-  - [ ] [Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)
-  - [ ] [Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
-- Securelist
-  - [ ] [Exploits and vulnerabilities in Q3 2026](https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/)
-- GuidePoint Security
-  - [ ] [Securing AI Agents: Extending SaaS Security to the Agentic Enterprise](https://www.guidepointsecurity.com/blog/ai-agent-security-saas/)
-  - [ ] [Non-Human Identities Are Exploding: What Organizations Should Prepare for in the Age of Agentic AI](https://www.guidepointsecurity.com/blog/non-human-identities-agentic-ai-idc-research/)
-- The Trail of Bits Blog
-  - [ ] [Answering your questions about Anthropic's lattice cryptography results](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/)
+  - [ ] [行动中的“史密斯探员”：面向互联网规模的 MCP 工具自动化安全分析](https://paper.seebug.org/3542)
+- 博客
+  - [ ] [曾匹夫之不若，固无可论者也](https://dyrnq.com/%e6%9b%be%e5%8c%b9%e5%a4%ab%e4%b9%8b%e4%b8%8d%e8%8b%a5%ef%bc%8c%e5%9b%ba%e6%97%a0%e5%8f%af%e8%ae%ba%e8%80%85%e4%b9%9f/)
+  - [ ] [CrashLoopBackOff](https://dyrnq.com/crashloopbackoff/)
+  - [ ] [踩坑的君主](https://dyrnq.com/%e8%b8%a9%e5%9d%91%e7%9a%84%e5%90%9b%e4%b8%bb/)
+  - [ ] [南宋光宁](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e5%85%89%e5%ae%81/)
+  - [ ] [加里宁格勒](https://dyrnq.com/%e5%8a%a0%e9%87%8c%e5%ae%81%e6%a0%bc%e5%8b%92/)
+  - [ ] [curl上传参数核心对比：`-F`、`-d` 与 `-T`](https://dyrnq.com/curl-%e4%b8%8a%e4%bc%a0%e5%8f%82%e6%95%b0%e6%a0%b8%e5%bf%83%e5%af%b9%e6%af%94%ef%bc%9a-f%e3%80%81-d-%e4%b8%8e-t/)
+  - [ ] [詹佥](https://dyrnq.com/%e8%a9%b9%e4%bd%a5/)
+- Recent Commits to cve:main
+  - [ ] [Update Fri Dec  4 15:35:13 UTC 2026](https://github.com/trickest/cve/commit/dc847a0c512a3f3fc1175af3c433789654ea01bf)
+- Darknet.org.uk
+  - [ ] [Twitter Hacked – The Forum Alias That Led to a Real Name](https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/)
 - Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
-  - [ ] [PEASS-ng v20261201-138d7e76](https://kitploit.com/en/posts/peass-ng-e1e779f6ce9070d3)
-  - [ ] [gguf-radar](https://kitploit.com/en/tools/github/root0ne/gguf-radar)
-  - [ ] [warpgate v0.31.0](https://kitploit.com/en/posts/warpgate-1eba2aaeb371c343)
-  - [ ] [advent-of-cve](https://kitploit.com/en/tools/github/e-minguez/advent-of-cve)
-  - [ ] [wapscan](https://kitploit.com/en/tools/gitlab/zentrocdot/wapscan)
-  - [ ] [openclaw v2026.12.1-beta.3](https://kitploit.com/en/posts/openclaw-64185959e8098f69)
-  - [ ] [gods-eye-view — Updated!](https://kitploit.com/en/posts/gods-eye-view-8058d07ccd961c6e)
-  - [ ] [strix v1.8.0](https://kitploit.com/en/posts/strix-b42ea3cc4b2f23a2)
+  - [ ] [opencti v7.261204.1](https://kitploit.com/en/posts/opencti-a7f8dd3614b60aac)
+  - [ ] [Sentinel Pi - Personal CLI CyberLab](https://kitploit.com/en/tools/gitlab/dobybaxter127/sentinelpi)
+  - [ ] [zimbra-vulnerability-tracker](https://kitploit.com/en/tools/github/jburgess-r7/zimbra-vulnerability-tracker)
+  - [ ] [prowler v5.54.0](https://kitploit.com/en/posts/prowler-6d3e127e03dd254b)
+  - [ ] [craft-anything v0.6.1-nightly.20261204.47284095854.1.g43e0021289ee](https://kitploit.com/en/posts/craft-anything-f4a6a70b7544b805)
+  - [ ] [open-suite](https://kitploit.com/en/tools/github/scottsturrock/open-suite)
+  - [ ] [ArtexPot](https://kitploit.com/en/tools/github/nebusec/artexpot)
+  - [ ] [openness-collector](https://kitploit.com/en/tools/github/s4e-io/openness-collector)
+  - [ ] [Phishing and Brand Protection](https://kitploit.com/en/tools/gitlab/darkradarcom/phishing-brand-protection)
+  - [ ] [Threat Intelligence](https://kitploit.com/en/tools/gitlab/darkradarcom/threat-intelligence)
+  - [ ] [Attack Surface Management](https://kitploit.com/en/tools/gitlab/darkradarcom/attack-surface-management)
+  - [ ] [Third-Party Risk](https://kitploit.com/en/tools/gitlab/darkradarcom/third-party-risk)
+  - [ ] [osint_stuff_tool_collection — Updated!](https://kitploit.com/en/posts/osint_stuff_tool_collection-b24e291345d01da1)
+  - [ ] [Executive Protection](https://kitploit.com/en/tools/gitlab/darkradarcom/executive-protection)
+  - [ ] [IMSIcatcher](https://kitploit.com/en/tools/github/28zaaky/imsicatcher)
+  - [ ] [product-security](https://kitploit.com/en/tools/github/nvidia/product-security)
+  - [ ] [zaproxy w2026-12-03](https://kitploit.com/en/posts/zaproxy-c40176e76d508782)
+- GuidePoint Security
+  - [ ] [AI, Post-Quantum Cryptography, and Crypto Agility: Why Organizations Must Prepare Now](https://www.guidepointsecurity.com/blog/ai-post-quantum-cryptography-and-crypto-agility/)
+- Didier Stevens
+  - [ ] [Update: search-for-compression.py Version 0.0.9](https://blog.didierstevens.com/2026/12/04/update-search-for-compression-py-version-0-0-9/)
+- CCC Event Blog
+  - [ ] [40C3: Überraschungsrunde Tickets](https://events.ccc.de/2026/12/04/40c3-ueberraschungsrunde-tickets/)
 - Malwarebytes
-  - [ ] [Meta says its glasses hide faces. Privacy groups say otherwise](https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise)
-  - [ ] [Can AI break post-quantum encryption? Here’s what Anthropic found](https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found)
-- Binary Ninja
-  - [ ] [Context-Aware DSP Analysis: TMS320 C6x](https://binary.ninja/2026/12/01/context-aware-dsp-analysis.html)
-- Horizon3
-  - [ ] [Your First 100 Days as CISO](https://horizon3.ai/downloads/ebook/your-first-100-days-ciso-guide/)
+  - [ ] [Extortion gang emails LifeStance patients a link to leaked data](https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data)
+  - [ ] [Sex, drugs, and knives: Amazon cracks down on kids’ AI toys](https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys)
+- SentinelOne
+  - [ ] [The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)](https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/)
+- Sucuri Blog
+  - [ ] [Types of SSL certificates explained: DV, OV, EV, wildcard and SAN](https://blog.sucuri.net/2026/12/types-of-ssl-certificates-explained-dv-ov-ev-wildcard-and-san.html)
 - Checkmarx
-  - [ ] [A Wider Net: GPT Astra Is Now in Checkmarx Fusion SAST](https://checkmarx.com/blog/a-wider-net-gpt-astra-now-in-checkmarx-fusion-sast/)
-- HackerNews
-  - [ ] [RabbitMQ OAuth2 严重漏洞可无凭据获取管理员权限](http://0.0.0.0:8080/post/64976)
-  - [ ] [加拿大保险公司 Pacific Blue Cross 调查网络攻击事件](http://0.0.0.0:8080/post/64975)
-  - [ ] [新型 Weight2Shell 攻击藏匿 AI 后门，可在特定硬件上激活](http://0.0.0.0:8080/post/64974)
-  - [ ] [黑客利用 WordPress WP Rocket 严重漏洞入侵站点](http://0.0.0.0:8080/post/64973)
-  - [ ] [Turnitin 确认教育平台入侵事件导致学生数据外泄](http://0.0.0.0:8080/post/64972)
-  - [ ] [德国药妆连锁 dm 披露 Bazaarvoice 客户数据泄露事件](http://0.0.0.0:8080/post/64971)
-- 黑鸟
-  - [ ] [蜜罐反杀 AI 黑客：七款蜜罐把 ARTEX 的枪口转向攻击者](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190165&idx=1&sn=ba1001e465aaa4416155404cb94d7d7b)
+  - [ ] [Checkmarx Named a Leader for the 8th Time in the 2026 Gartner® Magic Quadrant™ for Application Security Testing](https://checkmarx.com/blog/checkmarx-named-leader-8th-time-2026-gartner-magic-quadrant-ast/)
 - 奇客Solidot–传递最新科技情报
-  - [ ] [室内环境富含微塑料和纳米塑料](https://www.solidot.org/story?sid=86045)
-  - [ ] [猛禽能猎杀重达 20 公斤的成年狒狒](https://www.solidot.org/story?sid=86044)
-  - [ ] [Google 宣布扩大短信验证以解锁被封禁的账号](https://www.solidot.org/story?sid=86043)
-  - [ ] [中餐进入非遗名单](https://www.solidot.org/story?sid=86042)
-  - [ ] [牛津的 2026 年年度单词是 slopaganda](https://www.solidot.org/story?sid=86041)
-  - [ ] [Anthropic 模型在基于格的后量子算法中发现弱点](https://www.solidot.org/story?sid=86040)
-  - [ ] [亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软](https://www.solidot.org/story?sid=86038)
-  - [ ] [由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节](https://www.solidot.org/story?sid=86037)
-  - [ ] [洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品](https://www.solidot.org/story?sid=86036)
-- 看雪学苑
-  - [ ] [『本周更新1节+彩蛋』冰与火的战歌：Windows内核攻防实战](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624876&idx=3&sn=29675989c1e7cdc4c3cc342fe46a22fa)
-  - [ ] [伪装成手机检测工具，竟能秘密录音、窃取聊天记录：苹果应用商店曝间谍软件](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624876&idx=2&sn=033b028419aab3730c94421d8811a93d)
-  - [ ] [浅谈ios的风控检测与对抗](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624876&idx=1&sn=64b33a48636d071a11eea23b5c3c4564)
-- 安全内参
-  - [ ] [暗网有人公开兜售客户数据，国内某上市公司回应](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516971&idx=2&sn=59bd82dd445a25d752bbdb8069dcc18f)
-  - [ ] [6亿条个人信息或遭泄露！日本沦为AI攻击重灾区](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516971&idx=1&sn=8bd203082d5fc7253bc0a8ff9df70710)
-- 奇安信 CERT
-  - [ ] [【已复现】RabbitMQ OAuth2 令牌端点代理认证绕过漏洞(QVD-2026-118175)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508308&idx=1&sn=1143bcd0b53a44a992a566ddb1ca2297)
-- 安全客
-  - [ ] [号称100防渗透的美军云平台破了](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791010&idx=1&sn=68581b29a20f9bc482ec1155beb9f2ce)
-- 信息安全国家工程研究中心
-  - [ ] [新版密码应用标识国标12月1日起正式实施](https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505720&idx=1&sn=51c901d6c8bf5926d3aac1172e1fd4be)
-- 代码卫士
-  - [ ] [USB2Shell：无需登录，恶意USB设备即可获得 root 权限的 Linux 内核漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527858&idx=2&sn=4d44fdf698348089b68b50e968896b53)
-  - [ ] [Juniper Session Smart Conductor 严重漏洞已遭利用](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527858&idx=1&sn=c432740740dcf59fb23b94bf7a80b894)
-- 二道情报贩子
-  - [ ] [内核亲自执行了 U 盘发来的命令，还是 root](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490125&idx=1&sn=981ebd0cc76f36c0b790747606e10614)
-- 绿盟科技CERT
-  - [ ] [【漏洞通告】RabbitMQ OAuth2未授权令牌获取漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494352&idx=1&sn=760c1c2bed33f1be2db37643c46bf7c1)
-- 微步在线
-  - [ ] [Artex官方FAQ](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188833&idx=1&sn=d35b04e213f8054a618e34292283ab7a)
-- M01N Team
-  - [ ] [AI安全案例分析｜TrojanPony：伪装成热门 AI Skill 的 Windows 木马攻击](https://mp.weixin.qq.com/s?__biz=MzkyMTI0NjA3OA==&mid=2247495801&idx=1&sn=5d02b13a3cfa285e36136281ae671973)
-- 中国信息安全
-  - [ ] [观点 | 建设面向智能时代的个人信息保护制度](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268911&idx=4&sn=a58613ca318072693dfa205670299e9a)
-  - [ ] [专家解读 | 顺应数智时代发展需求 加快提升全民数字素养与技能](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268911&idx=3&sn=160b7e70103184920c88e241fdae099a)
-  - [ ] [发布 | 科技部发布《智能机器人研发伦理指引》](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268911&idx=2&sn=5df5464a47e6f3e57ab4c141b565b147)
-  - [ ] [中央网信办国际合作局：深化网络生态治理国际交流合作 携手构建网络空间命运共同体](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268911&idx=1&sn=de525c0f9097a014120823c983b14ae5)
-- 安全牛
-  - [ ] [十一部门联合公布《分布式数字身份互通互认应用规定》；Claude AI 发现针对 ML-KEM 和 ML-DSA 数学基础的量子攻击方法 | 牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143434&idx=2&sn=b843f8cb0e0bbcf93f5da1d4f3467e3b)
-  - [ ] [没出事故也被罚：两份警告处罚书改变了什么](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143434&idx=1&sn=9f9d307749b414c71c7878d3ac7c33e4)
-- 数世咨询
-  - [ ] [价值图谱 | 数字证书认证系统核心能力介绍](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544688&idx=1&sn=d5034847394f07af8f95104f7ccd304b)
-- 极客公园
-  - [ ] [在手机上做 AI 视频，LibTV APP 真让我玩爽了](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117739&idx=1&sn=feb95221e417b0e3c8552984585b23fa)
-  - [ ] [机器人开始求签了，年轻人还想让它干点什么？](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117721&idx=1&sn=0bee15df25cd6901d7230210b23eddf3)
-  - [ ] [与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117647&idx=1&sn=1fa6b26bc60afe8aa25cf746d436954f)
-- 威胁猎人Threat Hunter
-  - [ ] [助贷数据外泄后遗症：假催收如何半路截走银行回款](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247505908&idx=1&sn=fdb9e48659e78f376c263b78e13e9aac)
-- 奇安信威胁情报中心
-  - [ ] [AI 攻击进入“机器节奏”：从 BabidiGhost、Rhysida 到 ARTEX 的真实证据](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521601&idx=1&sn=6d60fbaac991a7ac08c28e1d6213af46)
+  - [ ] [Bernie Sanders 呼吁对亿万富翁征税](https://www.solidot.org/story?sid=86083)
+  - [ ] [男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡](https://www.solidot.org/story?sid=86082)
+  - [ ] [全球暖化增加闪电的频率](https://www.solidot.org/story?sid=86081)
+  - [ ] [英国 AI 大臣建议英国人开设两个银行账号](https://www.solidot.org/story?sid=86080)
+  - [ ] [世界最大野生动物通道在加州启用](https://www.solidot.org/story?sid=86078)
+  - [ ] [亚马逊限制销售 AI 玩具](https://www.solidot.org/story?sid=86077)
+  - [ ] [Mastodon 5.0 释出](https://www.solidot.org/story?sid=86076)
+  - [ ] [比特币币值跌至 5 万美元](https://www.solidot.org/story?sid=86075)
+  - [ ] [工信部起草人形机器人人机关系伦理标准](https://www.solidot.org/story?sid=86074)
+  - [ ] [今年冬季中国气温总体偏高](https://www.solidot.org/story?sid=86073)
+  - [ ] [鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒](https://www.solidot.org/story?sid=86072)
 - 威努特安全网络
-  - [ ] [百万！威努特中标某大型能源电力企业超融合一体机项目](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145349&idx=1&sn=202ba2304aa77d3ae647acb39efb6874)
-- 火绒安全
-  - [ ] [诚邀渠道合作伙伴共启新征程](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539136&idx=2&sn=c1ea794bfa8b51a326577f5a5be0f6a0)
-  - [ ] [火绒安全终端防护数据月报（2026-11）](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539136&idx=1&sn=752554390e1ed2d94c166e7379c1178c)
-- 吴鲁加
-  - [ ] [不知道](https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486359&idx=1&sn=12df994eb401ff9c574f286ed8d6b2fe)
-- 字节跳动技术团队
-  - [ ] [优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=2&sn=7089b965cccb2555be5fff9c549a2d3c)
-  - [ ] [AgentKit 实战：从 “能跑” 到 “可信”，让 Skill 经得起生产检验](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=1&sn=4a4780334578a8d6f020a5bf44bc034f)
-- 情报分析师
-  - [ ] [伊朗竟然利用马斯克的星链开展军事行动？](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570297&idx=1&sn=eac5029540fd5f0661d4042a4d5d9a53)
-- 专注安管平台
-  - [ ] [Gartner：2026年SIEM（安全信息与事态管理）市场分析](https://mp.weixin.qq.com/s?__biz=MzUyNzMxOTAwMw==&mid=2247485298&idx=1&sn=26f0352c2e32f5190121a7a5cd181acf)
+  - [ ] [新国标实施！关乎工控、通信、物联网、低空经济设备底层安全](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145428&idx=1&sn=495dcd6653345ed695cd95d0a399161f)
+- 绿盟科技CERT
+  - [ ] [【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415)
+- 安全客
+  - [ ] [八巨头罕见联手：AI正在拆掉HTTPS的地基](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791082&idx=1&sn=6e197dda1a9f903b671e3746673cb402)
+- 腾讯玄武实验室
+  - [ ] [每日安全动态推送(26/12/4)](https://mp.weixin.qq.com/s?__biz=MzA5NDYyNDI0MA==&mid=2651960603&idx=1&sn=582cc36eaf54bd4ef7e76531df8f6b3e)
+- 看雪学苑
+  - [ ] [本周五求职专栏！高薪岗位更新汇总](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625166&idx=3&sn=f01b2b3f498620da387691afb5cbb6c0)
+  - [ ] [“产、学、研、用”四方共话抗量子密码迁移提速](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625166&idx=2&sn=cc56d35087b5025168177c08f534fb76)
+  - [ ] [Android逆向实战：客户端逻辑分析与签名校验研究](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625166&idx=1&sn=db5de60f760c985820decfb770065b46)
+- rtl-sdr.com
+  - [ ] [Waveglass: An Open-Source Driver for Cheap MSi2500/MSi001 RSP1 Clones and a 24/7 Raspberry Pi Radio Logger](https://www.rtl-sdr.com/waveglass-an-open-source-driver-for-cheap-msi2500-msi001-rsp1-clones-and-a-24-7-raspberry-pi-radio-logger/)
+  - [ ] [Inmarsat-C Signal Meter: A Free Tool for Pointing L-Band Antennas at Inmarsat Satellites](https://www.rtl-sdr.com/inmarsat-c-signal-meter-a-free-tool-for-pointing-l-band-antennas-at-inmarsat-satellites/)
+  - [ ] [ValveRadioSdr: A Vintage Vacuum Tube Radio Simulator for the RTL-SDR](https://www.rtl-sdr.com/valveradiosdr-a-vintage-vacuum-tube-radio-simulator-for-the-rtl-sdr/)
+- 代码卫士
+  - [ ] [vBulletin2Shell：无需登录即可运行命令的严重漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=2&sn=f802a8346e78796f852bebe46a9c088b)
+  - [ ] [PLC2Shell: CODESYS 严重漏洞可使黑客无需密码即可接管工业控制器](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=1&sn=3606b51285994558899a29d66586cec5)
+- 绿盟科技研究通讯
+  - [ ] [AI与云安全事件案例分析周报 | 2026.11.30- 2026.12.04](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500475&idx=1&sn=e82ba0623f46c6acff931515fcd7c8d5)
+- 青衣十三楼飞花堂
+  - [ ] [从AI对密码学的威胁想开去](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490120&idx=1&sn=986cc8265d7d4ea8efcb8988a1731fea)
+- 我的安全视界观
+  - [ ] [我的读书笔记：不复盘的仗，感觉少了灵魂](https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488321&idx=1&sn=d85cf703947db3c84150adcb4fe57a84)
+- 体验盒子
+  - [ ] [macOS 下 Obsidian导出 PDF 中文变空白的完美解决方案](https://www.uedbox.com/post/120211/)
+- 奇安信 CERT
+  - [ ] [安全热点周报：黑客利用 WP Rocket 严重漏洞入侵 WordPress 网站，无需认证即可远程执行代码](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961)
+- Shostack & Friends Blog
+  - [ ] [Pointers to cryptographic analysis](https://shostack.org/blog/pointers-to-cryptographic-analysis/)
+- Trustlook blog
+  - [ ] [Agent prompt library: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/agent-prompt-library-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Agent prompt library: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/agent-prompt-library-a-complete-2027-checklist-for-teams/)
+  - [ ] [Agent prompt library: Free Template and How to Use It](https://www.trustlook.com/blog/agent-prompt-library-free-template-and-how-to-use-it/)
+  - [ ] [AI support maturity model: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/ai-support-maturity-model-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [AI support maturity model: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/ai-support-maturity-model-a-complete-2027-checklist-for-teams/)
+  - [ ] [AI support maturity model: Free Template and How to Use It](https://www.trustlook.com/blog/ai-support-maturity-model-free-template-and-how-to-use-it/)
+  - [ ] [Agent risk register: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/agent-risk-register-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Agent risk register: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/agent-risk-register-a-complete-2027-checklist-for-teams/)
+  - [ ] [Agent risk register: Free Template and How to Use It](https://www.trustlook.com/blog/agent-risk-register-free-template-and-how-to-use-it/)
+  - [ ] [Conversation QA rubric: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/conversation-qa-rubric-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Conversation QA rubric: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/conversation-qa-rubric-a-complete-2027-checklist-for-teams/)
+  - [ ] [Conversation QA rubric: Free Template and How to Use It](https://www.trustlook.com/blog/conversation-qa-rubric-free-template-and-how-to-use-it/)
+  - [ ] [Vendor scorecard: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/vendor-scorecard-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Vendor scorecard: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/vendor-scorecard-a-complete-2027-checklist-for-teams/)
+  - [ ] [Vendor scorecard: Free Template and How to Use It](https://www.trustlook.com/blog/vendor-scorecard-free-template-and-how-to-use-it/)
+  - [ ] [Agent launch checklist: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/agent-launch-checklist-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Agent launch checklist: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/agent-launch-checklist-a-complete-2027-checklist-for-teams/)
+  - [ ] [Agent launch checklist: Free Template and How to Use It](https://www.trustlook.com/blog/agent-launch-checklist-free-template-and-how-to-use-it/)
+  - [ ] [AI support KPI dashboard: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/ai-support-kpi-dashboard-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [AI support KPI dashboard: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/ai-support-kpi-dashboard-a-complete-2027-checklist-for-teams/)
+  - [ ] [AI support KPI dashboard: Free Template and How to Use It](https://www.trustlook.com/blog/ai-support-kpi-dashboard-free-template-and-how-to-use-it/)
+  - [ ] [Agent policy template: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/agent-policy-template-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Agent policy template: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/agent-policy-template-a-complete-2027-checklist-for-teams/)
+  - [ ] [Agent policy template: Free Template and How to Use It](https://www.trustlook.com/blog/agent-policy-template-free-template-and-how-to-use-it/)
+  - [ ] [Support agent RFP template: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/support-agent-rfp-template-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [Support agent RFP template: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/support-agent-rfp-template-a-complete-2027-checklist-for-teams/)
+  - [ ] [Support agent RFP template: Free Template and How to Use It](https://www.trustlook.com/blog/support-agent-rfp-template-free-template-and-how-to-use-it/)
+  - [ ] [AI agent security checklist: Examples, Scoring Criteria, and Downloadable Framework](https://www.trustlook.com/blog/ai-agent-security-checklist-examples-scoring-criteria-and-downloadable-framework/)
+  - [ ] [AI agent security checklist: A Complete 2027 Checklist for Teams](https://www.trustlook.com/blog/ai-agent-security-checklist-a-complete-2027-checklist-for-teams/)
+  - [ ] [AI agent security checklist: Free Template and How to Use It](https://www.trustlook.com/blog/ai-agent-security-checklist-free-template-and-how-to-use-it/)
+  - [ ] [Customer advisory workflows: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/customer-advisory-workflows-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Customer advisory workflows: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/customer-advisory-workflows-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Customer advisory workflows: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/customer-advisory-workflows-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [NPS follow-up agents: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/nps-follow-up-agents-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [NPS follow-up agents: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/nps-follow-up-agents-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [NPS follow-up agents: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/nps-follow-up-agents-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Onboarding success agents: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/onboarding-success-agents-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Onboarding success agents: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/onboarding-success-agents-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Onboarding success agents: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/onboarding-success-agents-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Customer health agents: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/customer-health-agents-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Customer health agents: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/customer-health-agents-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Customer health agents: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/customer-health-agents-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Renewal intelligence: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/renewal-intelligence-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Renewal intelligence: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/renewal-intelligence-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Renewal intelligence: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/renewal-intelligence-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Voice-of-customer automation: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/voice-of-customer-automation-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Voice-of-customer automation: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/voice-of-customer-automation-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Voice-of-customer automation: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/voice-of-customer-automation-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Feature request triage: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/feature-request-triage-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Feature request triage: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/feature-request-triage-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Feature request triage: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/feature-request-triage-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Product feedback agents: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/product-feedback-agents-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Product feedback agents: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/product-feedback-agents-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Product feedback agents: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/product-feedback-agents-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Churn-risk support agents: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/churn-risk-support-agents-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Churn-risk support agents: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/churn-risk-support-agents-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Churn-risk support agents: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/churn-risk-support-agents-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Customer success agents: Practical Playbook for SaaS and B2B Teams](https://www.trustlook.com/blog/customer-success-agents-practical-playbook-for-saas-and-b2b-teams/)
+  - [ ] [Customer success agents: Workflow Design, Metrics, and Team Handoffs](https://www.trustlook.com/blog/customer-success-agents-workflow-design-metrics-and-team-handoffs/)
+  - [ ] [Customer success agents: How to Turn Conversations Into Actionable Signals](https://www.trustlook.com/blog/customer-success-agents-how-to-turn-conversations-into-actionable-signals/)
+  - [ ] [Developer portals for AI agents: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/developer-portals-for-ai-agents-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Developer portals for AI agents: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/developer-portals-for-ai-agents-architecture-patterns-for-production-integrations/)
+  - [ ] [Developer portals for AI agents: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/developer-portals-for-ai-agents-developer-guide-examples-and-security-notes/)
+  - [ ] [Agent test harnesses: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/agent-test-harnesses-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Agent test harnesses: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/agent-test-harnesses-architecture-patterns-for-production-integrations/)
+  - [ ] [Agent test harnesses: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/agent-test-harnesses-developer-guide-examples-and-security-notes/)
+  - [ ] [API rate limits for agents: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/api-rate-limits-for-agents-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [API rate limits for agents: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/api-rate-limits-for-agents-architecture-patterns-for-production-integrations/)
+  - [ ] [API rate limits for agents: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/api-rate-limits-for-agents-developer-guide-examples-and-security-notes/)
+  - [ ] [Agent authentication: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/agent-authentication-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Agent authentication: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/agent-authentication-architecture-patterns-for-production-integrations/)
+  - [ ] [Agent authentication: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/agent-authentication-developer-guide-examples-and-security-notes/)
+  - [ ] [Support automation with webhooks: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/support-automation-with-webhooks-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Support automation with webhooks: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/support-automation-with-webhooks-architecture-patterns-for-production-integrations/)
+  - [ ] [Support automation with webhooks: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/support-automation-with-webhooks-developer-guide-examples-and-security-notes/)
+  - [ ] [Tool-calling APIs: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/tool-calling-apis-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Tool-calling APIs: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/tool-calling-apis-architecture-patterns-for-production-integrations/)
+  - [ ] [Tool-calling APIs: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/tool-calling-apis-developer-guide-examples-and-security-notes/)
+  - [ ] [Agent SDK evaluation: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/agent-sdk-evaluation-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Agent SDK evaluation: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/agent-sdk-evaluation-architecture-patterns-for-production-integrations/)
+  - [ ] [Agent SDK evaluation: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/agent-sdk-evaluation-developer-guide-examples-and-security-notes/)
+  - [ ] [MCP support agents: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/mcp-support-agents-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [MCP support agents: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/mcp-support-agents-architecture-patterns-for-production-integrations/)
+  - [ ] [MCP support agents: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/mcp-support-agents-developer-guide-examples-and-security-notes/)
+  - [ ] [AI agent webhooks: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/ai-agent-webhooks-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [AI agent webhooks: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/ai-agent-webhooks-architecture-patterns-for-production-integrations/)
+  - [ ] [AI agent webhooks: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/ai-agent-webhooks-developer-guide-examples-and-security-notes/)
+  - [ ] [Customer support agent API: Testing, Versioning, and Troubleshooting Guide](https://www.trustlook.com/blog/customer-support-agent-api-testing-versioning-and-troubleshooting-guide/)
+  - [ ] [Customer support agent API: Architecture Patterns for Production Integrations](https://www.trustlook.com/blog/customer-support-agent-api-architecture-patterns-for-production-integrations/)
+  - [ ] [Customer support agent API: Developer Guide, Examples, and Security Notes](https://www.trustlook.com/blog/customer-support-agent-api-developer-guide-examples-and-security-notes/)
+  - [ ] [Agent service-level objectives: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/agent-service-level-objectives-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [Agent service-level objectives: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/agent-service-level-objectives-signals-alerts-and-runbook-examples/)
+  - [ ] [Agent service-level objectives: Operational Playbook for Production Teams](https://www.trustlook.com/blog/agent-service-level-objectives-operational-playbook-for-production-teams/)
+  - [ ] [Release management for agents: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/release-management-for-agents-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [Release management for agents: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/release-management-for-agents-signals-alerts-and-runbook-examples/)
+  - [ ] [Release management for agents: Operational Playbook for Production Teams](https://www.trustlook.com/blog/release-management-for-agents-operational-playbook-for-production-teams/)
+  - [ ] [Hallucination monitoring: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/hallucination-monitoring-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [Hallucination monitoring: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/hallucination-monitoring-signals-alerts-and-runbook-examples/)
+  - [ ] [Hallucination monitoring: Operational Playbook for Production Teams](https://www.trustlook.com/blog/hallucination-monitoring-operational-playbook-for-production-teams/)
+  - [ ] [Agent trace analysis: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/agent-trace-analysis-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [Agent trace analysis: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/agent-trace-analysis-signals-alerts-and-runbook-examples/)
+  - [ ] [Agent trace analysis: Operational Playbook for Production Teams](https://www.trustlook.com/blog/agent-trace-analysis-operational-playbook-for-production-teams/)
+  - [ ] [AI support runbooks: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/ai-support-runbooks-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [AI support runbooks: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/ai-support-runbooks-signals-alerts-and-runbook-examples/)
+  - [ ] [AI support runbooks: Operational Playbook for Production Teams](https://www.trustlook.com/blog/ai-support-runbooks-operational-playbook-for-production-teams/)
+  - [ ] [Agent latency optimization: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/agent-latency-optimization-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [Agent latency optimization: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/agent-latency-optimization-signals-alerts-and-runbook-examples/)
+  - [ ] [Agent latency optimization: Operational Playbook for Production Teams](https://www.trustlook.com/blog/agent-latency-optimization-operational-playbook-for-production-teams/)
+  - [ ] [Model outage fallback: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/model-outage-fallback-how-to-improve-reliability-without-slowing-delivery/)
+  - [ ] [Model outage fallback: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/model-outage-fallback-signals-alerts-and-runbook-examples/)
+  - [ ] [Web chat agents: Metrics, Costs, and Common Failure Modes](https://www.trustlook.com/blog/web-chat-agents-metrics-costs-failure-modes/)
+  - [ ] [Accessible AI support: Channel Strategy, UX, and Security Considerations](https://www.trustlook.com/blog/accessible-ai-support-channel-strategy-ux-security/)
+  - [ ] [Accessible AI support: Implementation Guide with Routing Examples](https://www.trustlook.com/blog/accessible-ai-support-implementation-routing-examples/)
+  - [ ] [Accessible AI support: Metrics, Costs, and Common Failure Modes](https://www.trustlook.com/blog/accessible-ai-support-metrics-costs-failure-modes/)
+  - [ ] [After-hours support agents: Channel Strategy, UX, and Security Considerations](https://www.trustlook.com/blog/after-hours-support-agents-channel-strategy-ux-security/)
+  - [ ] [After-hours support agents: Implementation Guide with Routing Examples](https://www.trustlook.com/blog/after-hours-support-agents-implementation-routing-examples/)
+  - [ ] [After-hours support agents: Metrics, Costs, and Common Failure Modes](https://www.trustlook.com/blog/after-hours-support-agents-metrics-costs-failure-modes/)
+  - [ ] [Omnichannel agent routing: Channel Strategy, UX, and Security Considerations](https://www.trustlook.com/blog/omnichannel-agent-routing-channel-strategy-ux-security/)
+  - [ ] [Omnichannel agent routing: Implementation Guide with Routing Examples](https://www.trustlook.com/blog/omnichannel-agent-routing-implementation-routing-examples/)
+  - [ ] [Omnichannel agent routing: Metrics, Costs, and Common Failure Modes](https://www.trustlook.com/blog/omnichannel-agent-routing-metrics-costs-failure-modes/)
+  - [ ] [AI agent observability: Operational Playbook for Production Teams](https://www.trustlook.com/blog/ai-agent-observability-operational-playbook-production/)
+  - [ ] [AI agent observability: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/ai-agent-observability-signals-alerts-runbook-examples/)
+  - [ ] [AI agent observability: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/ai-agent-observability-improve-reliability-without-slowing-delivery/)
+  - [ ] [Agent incident response: Operational Playbook for Production Teams](https://www.trustlook.com/blog/agent-incident-response-operational-playbook-production/)
+  - [ ] [Agent incident response: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/agent-incident-response-signals-alerts-runbook-examples/)
+  - [ ] [Agent incident response: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/agent-incident-response-improve-reliability-without-slowing-delivery/)
+  - [ ] [Support agent downtime: Operational Playbook for Production Teams](https://www.trustlook.com/blog/support-agent-downtime-operational-playbook-production/)
+  - [ ] [Support agent downtime: Signals, Alerts, and Runbook Examples](https://www.trustlook.com/blog/support-agent-downtime-signals-alerts-runbook-examples/)
+  - [ ] [Support agent downtime: How to Improve Reliability Without Slowing Delivery](https://www.trustlook.com/blog/support-agent-downtime-improve-reliability-without-slowing-delivery/)
+  - [ ] [Model outage fallback: Operational Playbook for Production Teams](https://www.trustlook.com/blog/model-outage-fallback-operational-playbook-production/)
+- 安全内参
+  - [ ] [美国国防部正在将网络安全重点转向武器系统和运营技术](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516989&idx=2&sn=7ef54a159517afef6fc9698b7c0485d2)
+  - [ ] [多国央行加快部署后量子密码，银行业或新增数百亿元网安预算](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516989&idx=1&sn=d3823e334aef2dce5328da67fa96f0fa)
+- 360 Netlab Blog - Network Security Research Lab at 360
+  - [ ] [金融行业网络安全监测月报(202611)](https://blog.netlab.360.com/jin-rong-xing-ye-wang-luo-an-quan-jian-ce-yue-bao-202611/)
+  - [ ] [AI安全专题周报（20261204）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261204/)
+- 奇安信威胁情报中心
+  - [ ] [供应链安全威胁档案周报——W49](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df)
+  - [ ] [每周高级威胁情报解读(2026.11.27~12.03)](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156)
+- 中国信息安全
+  - [ ] [评论 | 厘清言论边界，莫让“饭圈”成“戾场”](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=5&sn=360e7f5ee925199c1bee12974515385d)
+  - [ ] [观点 | 合理配置智能体应用中网络安全保护义务](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=4&sn=e99201fc95249d84f480006af76cb8c3)
+  - [ ] [观点 | 智能体“读取”用户手机应用程序里内容的法律思考](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=3&sn=9b16cf7bf37019493b4b1347db15e7f5)
+  - [ ] [财通记账、复盘盒子、优理宝……这34款APP及SDK存在违法违规收集个人信息等行为](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=2&sn=dfa404389f2931eb52d9dd4d71c2e10a)
+  - [ ] [从网络防御到业务韧性：构建面向勒索攻击的可信恢复体系](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=1&sn=5f0b33576a70d29c23b3e88dc13b2494)
+  - [ ] [《中国信息安全》杂志2026年第11期目录](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268985&idx=2&sn=9930bdc2afcc51811c93c416535c1985)
+  - [ ] [中国信息安全测评中心主任彭涛：以人为本 向上向善](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268985&idx=1&sn=ec95cc288519a87b5a57704bfa8172f3)
+  - [ ] [烽火将燃，共筑数智长城｜第四届“长城杯”网数智安全大赛（防护赛）报名通道持续开启](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268978&idx=1&sn=7cecda95beb82735c92e6459e8ae90ea)
 - 安全圈
-  - [ ] [【安全圈】针对Claude Code恶意投毒：伪造技能插件刷榜GitHub窃取CI密钥](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080150&idx=3&sn=e1c4bdecd7decc5e6d6d847f13316056)
-  - [ ] [【安全圈】谷歌验证器更新引发iOS闪退：MFA受阻致大量服务断联](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080150&idx=2&sn=5c645e3ab651e2de215e7e0dd111d470)
-  - [ ] [【安全圈】上海地铁App早高峰异常：计次票引发大面积服务瘫痪](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080150&idx=1&sn=e7a809808fb6ca8d3514a380b8d3c3a8)
-- 丁爸 情报分析师的工具箱
-  - [ ] [【开源报告】尼日尔收回油藏权益，或影响我方10亿美元开发投资](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158139&idx=1&sn=8647caaf74b9ccce136f6127a0ce74da)
-- 360数字安全
-  - [ ] [筑渠聚势 向新攻坚｜360标品BU 2026年度冲刺会圆满召开](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587332&idx=2&sn=0a5d6a6920bdac864e02ee676c131011)
-  - [ ] [喜报！360获评北京市总工会2026年新增重点支持的首都工匠学院](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587332&idx=1&sn=6fe953b89c86a993cef44814fa4817e2)
-- TrustedSec
-  - [ ] [SPN Validation](https://trustedsec.com/blog/spn-validation)
-- IT Service Management News
-  - [ ] [Linee guida della CE per FRIA (bozza)](http://blog.cesaregallotti.it/2026/12/linee-guida-della-ce-per-fria-bozza.html)
-  - [ ] [Linee guida EDPB sul legittimo interesse](http://blog.cesaregallotti.it/2026/12/linee-guida-edpb-sul-legittimo-interesse.html)
-- 迪哥讲事
-  - [ ] [Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！](https://mp.weixin.qq.com/s?__biz=MzIzMTIzNTM0MA==&mid=2247499702&idx=1&sn=4bdc9e3ac4924dac9243d446f75395fe)
-- 默安科技
-  - [ ] [幻阵AI Agent反制：把智能体攻击拖成一场“烧钱拉锯战”](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502254&idx=1&sn=06e054417880d24c2b474224b09bcfd1)
-- Over Security
-  - [ ] [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
-  - [ ] [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
-  - [ ] [UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
-  - [ ] [TCLBanker: Inside a Sophisticated Banking Trojan Targeting Brazilian Financial Institutions](https://flashpoint.io/blog/tclbanker-inside-a-sophisticated-banking-trojan/)
-  - [ ] [Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers)
-  - [ ] [Russia’s VK sneaks back onto App Store disguised as an app for dog owners](https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app)
-  - [ ] [Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site)
-- SEI Blog
-  - [ ] [A Four-Pillar Framework for Complex System Modernization](https://www.sei.cmu.edu/blog/a-four-pillar-framework-for-complex-system-modernization/?utm_source=blog&utm_medium=rss&utm_campaign=my_site_updates)
-- SANS Internet Storm Center, InfoCON: green
-  - [ ] [A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)](https://isc.sans.edu/diary/rss/33564)
-  - [ ] [ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)](https://isc.sans.edu/diary/rss/33560)
-- bellingcat
-  - [ ] [The December Daily: Test Yourself With Our Geolocation Challenge](https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/)
-- 娜璋AI安全之家
-  - [ ] [[智能体攻防实战] 四.IDA Pro-MCP和CodeBuddy配置教程与逆向分析实例](https://mp.weixin.qq.com/s?__biz=Mzg5MTM5ODU2Mg==&mid=2247503451&idx=1&sn=bf03e6b0284287e872f267b888266672)
+  - [ ] [【安全圈】Linux内核21年漏洞：IPv6包绕过防火墙](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=3&sn=5eaaa16aaf202e262bb5707bca740cf2)
+  - [ ] [【安全圈】700万诈骗案牵出AI算力黑市：非官方Seedance API三层套路翻车](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=2&sn=dd64bd48c8dc841ec661950769b38730)
+  - [ ] [【安全圈】沉睡17年钱包集体苏醒：650枚BTC连夜搬迁](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=1&sn=b70122af51a73ab33da93ef97dbfc1a5)
+- 极客公园
+  - [ ] [20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118101&idx=1&sn=f4e0fb1ab5a3dbda5d42c470bc007df2)
+  - [ ] [豆包工作 AI 同事发布：Agent 进企业，换了一种方式](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118097&idx=1&sn=3b58e1189c6663d3d575a77130d85bd8)
+- 安全牛
+  - [ ] [CNVD第47期周报：0day漏洞占比达77%；AWS监测AI系统成增长最快攻击目标，利用尝试一年增约800%｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=2&sn=a0419cc26ab21e45907f54d0d0831fca)
+  - [ ] [AISI 最难靶场被 5 小时攻破，但靶场本身配错了](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=1&sn=3b810d07eca89f4f9bc4d6db058bdab4)
+- 信息安全国家工程研究中心
+  - [ ] [工程中心受邀出席学科建设与科研管理交流大会 共探医疗行业网络与数据安全治理新路径](https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505755&idx=1&sn=a1e77289d002c5052141104cd0045d61)
+- 网络空间安全科学学报
+  - [ ] [【喜报】2027年度IEEE Fellow放榜：我刊编委苏洲教授入选](https://mp.weixin.qq.com/s?__biz=MzI0NjU2NDMwNQ==&mid=2247510600&idx=1&sn=a13a8fca98e917c3ca0922c5a9adbf67)
+- 情报分析师
+  - [ ] [伊朗推动情报机构重组并扩大反间谍管理权限，伊国内安全政策调整对我在伊经贸合作、海外战略项目及人员安全带来的潜在风险](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570365&idx=2&sn=f85578f2cb6fca8399db038e38312e5a)
+  - [ ] [从非洲到欧洲——国际刑警组织如何利用跨国数据追踪恐怖主义与犯罪网络？](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570365&idx=1&sn=ebb675b5b4105992cfe3ffeca4d8fd6a)
 - 安全行者老霍
-  - [ ] [提示注入检测软件：企业应该关注哪些能力？](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487009&idx=1&sn=8fc8aadcb310d4e3687e0f7a655eb40e)
-- Tor Project blog
-  - [ ] [Arti 2.9.0 released](https://blog.torproject.org/arti_2_9_0_released/)
-- Deeplinks
-  - [ ] [A New Tactic for Copyright Trolls Emerges](https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges)
-  - [ ] [Privacy's Defenders Podcast: Privacy's Relay Race](https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race)
-  - [ ] [🔌 Get Amped⚡ Your Donation Gets a Free Match!](https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match)
-- TG Soft Software House - News
-  - [ ] [<strong>Vir.IT eXplorer PRO</strong><strong> </strong>supera con il massimo risultato, l'ultimo <strong>test</strong> effettuato a<strong>&nbsp;settembre 2026</strong> da <strong>AppEsteem </strong>per i <strong>prodotti AV DeceptorFighters</strong>](http://www.tgsoft.it/italy/news_archivio.asp?id=1796)
-- Security Affairs
-  - [ ] [Japan’s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information](https://securityaffairs.com/204464/cyber-crime/japans-energy-firm-jera-reports-data-breach-investigates-exposure-of-business-information.html)
-  - [ ] [Anthropic Claude Discovers New Weaknesses in Lattice Cryptography](https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html)
-  - [ ] [U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-  - [ ] [Canada Detects Intrusions Likely Driven by AI Tools](https://securityaffairs.com/204416/hacking/canada-detects-intrusions-likely-driven-by-ai-tools.html)
-  - [ ] [UltraMob: Italian Spyware That Got Onto Apple’s App Store](https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html)
-- KitPloit - PenTest Tools!
-  - [ ] [PEASS-ng v20261201-138d7e76](https://kitploit.com/en/posts/peass-ng-e1e779f6ce9070d3)
-  - [ ] [gguf-radar](https://kitploit.com/en/tools/github/root0ne/gguf-radar)
-  - [ ] [warpgate v0.31.0](https://kitploit.com/en/posts/warpgate-1eba2aaeb371c343)
-  - [ ] [advent-of-cve](https://kitploit.com/en/tools/github/e-minguez/advent-of-cve)
-  - [ ] [wapscan](https://kitploit.com/en/tools/gitlab/zentrocdot/wapscan)
-  - [ ] [openclaw v2026.12.1-beta.3](https://kitploit.com/en/posts/openclaw-64185959e8098f69)
-  - [ ] [gods-eye-view — Updated!](https://kitploit.com/en/posts/gods-eye-view-8058d07ccd961c6e)
-  - [ ] [strix v1.8.0](https://kitploit.com/en/posts/strix-b42ea3cc4b2f23a2)
-- Krypt3ia
-  - [ ] [Weekly all-source espionage intelligence brief 11.30.26](https://krypt3ia.wordpress.com/2026/12/01/weekly-all-source-espionage-intelligence-brief-11-30-26/)
+  - [ ] [Google Threat Intelligence：AI威胁态势更新报告](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487037&idx=1&sn=78d083a3dbac8e534a4de663da2fda68)
+- 威胁猎人Threat Hunter
+  - [ ] [24小时下架防不住仿冒贷：黑产只靠前20分钟变现](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247505942&idx=1&sn=63aede51848c4d0873036d12b15bbb6f)
+- 360数字安全
+  - [ ] [智能体安全迎来“新标尺” 360率先通过中国信通院评估](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587355&idx=1&sn=72c5b15c5e95d335727c1eb2d47474f9)
+- 默安科技
+  - [ ] [从最近两个月完成的48个项目看 AI 红队和人工红队的区别](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502268&idx=1&sn=09f040ac270ef9f9ec451cbd869ce613)
+- 数世咨询
+  - [ ] [8家巨头联名示警：AI正在撬动互联网加密](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544712&idx=1&sn=636f86a354a25544d181e9d0b9288d78)
+- 火绒安全
+  - [ ] [诚邀渠道合作伙伴共启新征程](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=3&sn=c07ca987359bd74805f016ccd4f683d5)
+  - [ ] [【火绒安全周报】勒索组织公开拍卖英伟达绝密数据/六福集团遇数据安全事件](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=2&sn=aec7ffc3b909386bec70b700fc1041f3)
+  - [ ] [火绒小问答——「企业版」摄像头防护如何使用](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=1&sn=8757457490c8323b8195d60cacc39a03)
+- 国家互联网应急中心CNCERT
+  - [ ] [关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502714&idx=1&sn=c6ae1b5374450ef983de9931be6e3663)
+- 深信服千里目安全技术中心
+  - [ ] [网络安全信息与动态周报2026年第48期（11月23日-11月29日）](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=2&sn=47d17bf73253792c755b916da5d688dd)
+  - [ ] [【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330）](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b)
+- ICT Security Magazine
+  - [ ] [Dalla gestione delle CVE al Continuous Threat Exposure Management (CTEM)](https://www.ictsecuritymagazine.com/articoli/cve-gestione-ctem/)
+  - [ ] [Ecosistema italiano della cybersicurezza: il paradosso della sovranità digitale](https://www.ictsecuritymagazine.com/articoli/ecosistema-italiano-della-cybersicurezza/)
+  - [ ] [Harvest Now Decrypt Later (HNDL): il grande archivio del futuro, raccogliere oggi, decifrare domani](https://www.ictsecuritymagazine.com/articoli/harvest-now-decrypt-later-hndl/)
+  - [ ] [Infrastruttura iperconvergente (HCI): 50 domande per scegliere senza farsi pilotare dal marketing](https://www.ictsecuritymagazine.com/notizie/infrastruttura-iperconvergente-50-domande-hci/)
+- 复旦白泽战队
+  - [ ] [你的API Key真的安全吗？LiteLLM供应链投毒事件复盘](https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01)
 - Schneier on Security
-  - [ ] [A Three-Point Plan for AI Regulation](https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html)
+  - [ ] [Friday Squid Blogging: Giant Squid in Newfoundland](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html)
+  - [ ] [Detecting Police Cars Using Wi-Fi and Bluetooth](https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html)
+- 长亭科技
+  - [ ] [首批“人民信源”生态伙伴！长亭科技以AI安全能力守护时代可信](https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390910&idx=2&sn=ec6a40d7d2d75e7ab2b524071dbe3d15)
+  - [ ] [共建“AI＋安全”产学研创新高地，长亭科技与中关村两院达成战略合作](https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390910&idx=1&sn=2bb94bb91ae1c7c7af1a8e043c33b986)
+- 天黑说嘿话
+  - [ ] [AI + 网络信息安全：国际上这 12 张认证，](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486373&idx=1&sn=cee204509c252af7c91bb415794a6d47)
+  - [ ] [AI + 网络信息安全：国际上这 12 张认证，正在成为硬通货](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486366&idx=1&sn=8489602190081e3f6bfabb10cd58f035)
+- 奇安信病毒响应中心
+  - [ ] [每周勒索威胁摘要](https://mp.weixin.qq.com/s?__biz=MzI5Mzg5MDM3NQ==&mid=2247498665&idx=1&sn=1d11d5a101b1180ac0d265c82cb3133a)
 - The Hacker News
-  - [ ] [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
-  - [ ] [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-  - [ ] [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
-  - [ ] [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
-  - [ ] [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
-  - [ ] [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
-  - [ ] [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
-  - [ ] [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
-  - [ ] [Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
-  - [ ] [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
-  - [ ] [Google to Let Users Stop AI Training on Their Data Without Losing Search History](https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html)
-  - [ ] [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
-  - [ ] [Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html)
-- Full Disclosure
-  - [ ] [SEC Consult SA-20261201-0 :: Multiple Vulnerabilities in dormakaba Access Manager 92XX-K7 (BPA9), Compact Reader 9104, 9110, 9112 and Remote Reader 9115 (K5 & K6 with BPA9)](https://seclists.org/fulldisclosure/2026/Dec/13)
-  - [ ] [[REVIVE-SA-2026-005] Revive Adserver Vulnerabilities](https://seclists.org/fulldisclosure/2026/Dec/12)
-  - [ ] [miniBB 3.7.2 `banreason` Cross-Site Scripting Vulnerability](https://seclists.org/fulldisclosure/2026/Dec/11)
-  - [ ] [miniBB 3.7.2 `movedMsgs` SQL Injection Vulnerability](https://seclists.org/fulldisclosure/2026/Dec/10)
-  - [ ] [miniBB 3.7.2 `queryStr2` Open Redirect Vulnerability](https://seclists.org/fulldisclosure/2026/Dec/9)
-  - [ ] [miniBB 3.7.2 `X-Forwarded-For` SQL Injection	Vulnerability(CRITICAL)](https://seclists.org/fulldisclosure/2026/Dec/8)
-  - [ ] [miniBB 3.7.2 `whatus` Cross-Site Scripting Filter Bypass](https://seclists.org/fulldisclosure/2026/Dec/7)
-  - [ ] [miniBB 3.7.2 `deleteAll` Cross-Site Scripting Vulnerability](https://seclists.org/fulldisclosure/2026/Dec/6)
-  - [ ] [miniBB 3.7.2 `banip[]` SQL Injection Vulnerability](https://seclists.org/fulldisclosure/2026/Dec/5)
-  - [ ] [miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting	Vulnerability](https://seclists.org/fulldisclosure/2026/Dec/4)
-  - [ ] [Android Setup Wizard pre-provisioned state escape (Pixel, Samsung, Motorola, others), unpatched, vendor Won't Fix](https://seclists.org/fulldisclosure/2026/Dec/3)
-  - [ ] [Follow-Up: Incomplete Remediation of CVE-2020-8166 and CSRF Isolation Weaknesses in Ruby on Rails](https://seclists.org/fulldisclosure/2026/Dec/2)
-  - [ ] [0day Rubbish batch 19 - 7 advisories (2 unauthenticated) in closed-source products](https://seclists.org/fulldisclosure/2026/Dec/1)
-  - [ ] [Kilo server runs repo-supplied plugin/MCP code on project load;	CWE-829, CVSS 7.8](https://seclists.org/fulldisclosure/2026/Dec/0)
+  - [ ] [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+  - [ ] [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+  - [ ] [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+  - [ ] [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+  - [ ] [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+  - [ ] [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+  - [ ] [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+  - [ ] [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+- Over Security
+  - [ ] [Types of SSL certificates explained: DV, OV, EV, wildcard and SAN](https://blog.sucuri.net/2026/12/types-of-ssl-certificates-explained-dv-ov-ev-wildcard-and-san.html)
+  - [ ] [2027 Threat Forecast: When AI Accelerates the Attack Chain](https://flashpoint.io/blog/2027-threat-forecast-when-ai-accelerates-the-attack-chain/)
+  - [ ] [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+  - [ ] [American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days](https://therecord.media/american-bar-extended-website-outage-ai-attacks)
+  - [ ] [Post-Quantum Cryptography After the NSA Warning: Find Your 256-Bit Curves, Skip the Panic, Watch for the Scams](https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/)
+  - [ ] [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+  - [ ] [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
+  - [ ] [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation)
+  - [ ] [DoorDash says AI tools used to steal user data](https://therecord.media/doordash-data-breach-used-ai-tools)
+  - [ ] [Twitter Hacked – The Forum Alias That Led to a Real Name](https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/)
+  - [ ] [Sintesi riepilogativa delle campagne malevole nella settimana del 28 Novembre – 4 Dicembre](https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-28-novembre-4-dicembre/)
+  - [ ] [Texas investigating cyberattack on state environmental agency](https://therecord.media/texas-cyberattack-environmental-outage)
+  - [ ] [Le ultime dall’Italia, minacce e attacchi AI, compromissioni e breach inediti](https://www.telsy.com/le-ultime-dallitalia-minacce-e-attacchi-ai-compromissioni-e-breach-inediti/)
+  - [ ] [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+  - [ ] [Polish public health institute restricts IT access after cyber incident](https://therecord.media/polish-national-public-health-institute-cyber-disruption)
+  - [ ] [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+  - [ ] [Fake GTA VI for PC Is a Cobalt Strike Trap: Inside a Multi-Account GitHub Campaign Targeting Gamers](https://flare.io/learn/resources/blog/fake-gta-vi-cobalt-strike-github)
+  - [ ] [Chrome to ditch widely used cryptography as rumors of ‘break’ circulate](https://therecord.media/cryptography-google-chrome-security)
+  - [ ] [Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus](https://therecord.media/china-hackers-russia-belarus)
+  - [ ] [How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means](https://cyble.com/blog/aof-cisa-alert/)
+  - [ ] [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+  - [ ] [The Cyber Express Weekly Cyber Roundup: AI-Enabled Hackers Breach Canada, FBI Launches Countershift, and More](https://thecyberexpress.com/weekly-roundup-canada-ai-breach-fbi/)
+  - [ ] [BreachForums leak: dumped on 11 August by a new admin](https://ransomnews.com/breachforums-bf-st-leak-admin-dump-2026/)
+  - [ ] [Online 55mila password di forze dell’ordine e ministeri, anche la Pec del caso Revolut - IrpiMedia](https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/)
+  - [ ] [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+  - [ ] [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
+  - [ ] [BreachForums Hacked Again as Rival Cybercrime Forum Leaks 711,000 Email Addresses](https://thecyberexpress.com/breachforums-hacked/)
+  - [ ] [After NEXCOL Breach, Canada Takes Armed Forces Recruitment Site Offline](https://thecyberexpress.com/canada-cyberattacks-armed-forces-portal/)
+  - [ ] [Woolworths discloses data breach affecting 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+  - [ ] [DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw](https://thecyberexpress.com/doordash-cyberattack/)
+  - [ ] [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
+  - [ ] [Sophos says 54% of enterprises paid; public records say 7%](https://ransomnews.com/sophos-enterprise-ransomware-2026-payment-rate/)
+  - [ ] [Vulnerability & Patch Roundup — November 2026](https://blog.sucuri.net/2026/11/vulnerability-patch-roundup-november-2026.html)
+  - [ ] [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
+- KitPloit - PenTest Tools!
+  - [ ] [opencti v7.261204.1](https://kitploit.com/en/posts/opencti-a7f8dd3614b60aac)
+  - [ ] [Sentinel Pi - Personal CLI CyberLab](https://kitploit.com/en/tools/gitlab/dobybaxter127/sentinelpi)
+  - [ ] [zimbra-vulnerability-tracker](https://kitploit.com/en/tools/github/jburgess-r7/zimbra-vulnerability-tracker)
+  - [ ] [prowler v5.54.0](https://kitploit.com/en/posts/prowler-6d3e127e03dd254b)
+  - [ ] [craft-anything v0.6.1-nightly.20261204.47284095854.1.g43e0021289ee](https://kitploit.com/en/posts/craft-anything-f4a6a70b7544b805)
+  - [ ] [open-suite](https://kitploit.com/en/tools/github/scottsturrock/open-suite)
+  - [ ] [ArtexPot](https://kitploit.com/en/tools/github/nebusec/artexpot)
+  - [ ] [openness-collector](https://kitploit.com/en/tools/github/s4e-io/openness-collector)
+  - [ ] [Phishing and Brand Protection](https://kitploit.com/en/tools/gitlab/darkradarcom/phishing-brand-protection)
+  - [ ] [Threat Intelligence](https://kitploit.com/en/tools/gitlab/darkradarcom/threat-intelligence)
+  - [ ] [Attack Surface Management](https://kitploit.com/en/tools/gitlab/darkradarcom/attack-surface-management)
+  - [ ] [Third-Party Risk](https://kitploit.com/en/tools/gitlab/darkradarcom/third-party-risk)
+  - [ ] [osint_stuff_tool_collection — Updated!](https://kitploit.com/en/posts/osint_stuff_tool_collection-b24e291345d01da1)
+  - [ ] [Executive Protection](https://kitploit.com/en/tools/gitlab/darkradarcom/executive-protection)
+  - [ ] [IMSIcatcher](https://kitploit.com/en/tools/github/28zaaky/imsicatcher)
+  - [ ] [product-security](https://kitploit.com/en/tools/github/nvidia/product-security)
+  - [ ] [zaproxy w2026-12-03](https://kitploit.com/en/posts/zaproxy-c40176e76d508782)
 - Security Weekly Podcast Network (Audio)
-  - [ ] [Robo Sex Bots, Rejetto, College Board, Godfather, Artex, Baldr, Höðr, Cheats Codes... - SWN #638](http://sites.libsyn.com/18678/robo-sex-bots-rejetto-college-board-godfather-artex-baldr-hr-cheats-codes-swn-638)
-  - [ ] [AppSec News Roundup on Secure Architectures, Vulns, and Migrating Code - ASW #411](http://sites.libsyn.com/18678/appsec-news-roundup-on-secure-architectures-vulns-and-migrating-code-asw-411)
+  - [ ] [QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639](http://sites.libsyn.com/18678/qr-porn-microsoft-releak-pluto-claude-patch-times-larks-tongues-aaran-leyland-swn-639)
+- Security Affairs
+  - [ ] [Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus](https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html)
+  - [ ] [U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html)
+  - [ ] [Operation Silent Payout: hackers steal $265,000 through legitimate payment systems](https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html)
+  - [ ] [Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets](https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html)
+- SANS Internet Storm Center, InfoCON: green
+  - [ ] [Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33576)
+  - [ ] [ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33574)
+- 字节跳动安全中心
+  - [ ] [抖音生活服务反爬专测上线！漏洞奖金1000元起步！](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4)
+- Deeplinks
+  - [ ] [How EFF and Certbot Are Working to Protect Websites](https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites)
+  - [ ] [EFF's Reflections from MozFest 2026](https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026)
+- 丁爸 情报分析师的工具箱
+  - [ ] [【开源报告】德国情报体系改革调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158144&idx=1&sn=78457a78561e1d01b35339880f0936fc)
